@@ -1,0 +1,38 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 敏感配置（Cookie 等私密信息）
+# config.py 已提交为模板版本，不含真实 Cookie
+
+# 数据文件（包含真实用户信息，不公开）
+data/
+output/charts/
+
+# 大作业 PDF（可能含教师信息）
+大作业.pdf
+
+# Jupyter / 临时文件
+*.ipynb_checkpoints/
+.ipynb
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Selenium 驱动缓存
+.wdm/
